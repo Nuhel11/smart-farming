@@ -1,0 +1,130 @@
+/* PAGE CONTAINER */
+.crop-page {
+  min-height: 100vh;
+  background: #f5fff5; /* soft green background */
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+/* MAIN BOX */
+.crop-box {
+  background: white;
+  padding: 30px;
+  width: 100%;
+  max-width: 650px;
+  border-radius: 18px;
+  box-shadow: 0 4px 20px rgba(0, 100, 0, 0.15);
+  text-align: center;
+}
+
+/* TITLE */
+.crop-box h2 {
+  font-size: 28px;
+  color: #2e7d32;
+  margin-bottom: 10px;
+}
+
+.crop-box p {
+  color: #444;
+  margin-bottom: 20px;
+}
+
+/* INPUT + BUTTON ROW */
+.input-row {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.input-row input {
+  flex: 1;
+  padding: 12px 15px;
+  font-size: 16px;
+  border: 2px solid #c8e6c9;
+  border-radius: 10px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.input-row input:focus {
+  border-color: #2e7d32;
+}
+
+.input-row button {
+  background: #2e7d32;
+  color: white;
+  padding: 12px 18px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.input-row button:hover {
+  background: #1b5e20;
+}
+
+.input-row button:disabled {
+  background: #9ccc9c;
+  cursor: not-allowed;
+}
+
+/* ERROR MESSAGE */
+.error {
+  color: #d32f2f;
+  margin-top: 5px;
+  font-weight: 500;
+}
+
+/* LOADING */
+.loading {
+  margin-top: 10px;
+  color: #2e7d32;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* RESULTS */
+.crop-results {
+  margin-top: 25px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+}
+
+/* RESULT CARDS */
+.crop-card {
+  background: #e8f5e9;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 3px 10px rgba(0, 100, 0, 0.1);
+  text-align: left;
+  transition: 0.2s;
+}
+
+.crop-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 100, 0, 0.15);
+}
+
+.crop-card h3 {
+  color: #1b5e20;
+  margin-bottom: 10px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 480px) {
+  .input-row {
+    flex-direction: column;
+  }
+
+  .input-row button {
+    width: 100%;
+  }
+}
+
+

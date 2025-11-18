@@ -1,0 +1,36 @@
+# Node dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+ml-service/node_modules/
+*.pyc
+.env
+.cache/
+__pycache__/
+
+# Cache folders
+.cache/
+client/.cache/
+server/.cache/
+ml-service/.cache/
+
+# Build outputs
+dist/
+build/
+
+# Environment files
+.env
+client/.env
+server/.env
+ml-service/.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
