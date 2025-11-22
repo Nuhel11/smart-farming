@@ -1,0 +1,38 @@
+.app-container {
+  position: relative;
+}
+
+.navigation-tabs {
+  display: flex;
+  gap: 4px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 6px;
+  padding: 4px;
+}
+
+.tab-button {
+  background: transparent;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.8);
+  transition: all 0.3s;
+}
+
+.tab-button:hover {
+  color: white;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.tab-button.active {
+  background: white;
+  color: #2563eb;
+}
+
+.tab-button.active:hover {
+  color: #2563eb;
+  background: white;
+}
