@@ -11,7 +11,7 @@ __pycache__/
 
 # Cache folders
 .cache/
-admin-panel/cache/
+admin-panel/.cache/
 client/.cache/
 server/.cache/
 ml-service/.cache/
