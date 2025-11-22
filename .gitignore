@@ -1,6 +1,7 @@
 # Node dependencies
 node_modules/
 client/node_modules/
+admin-panel/node_modules/
 server/node_modules/
 ml-service/node_modules/
 *.pyc
@@ -10,6 +11,7 @@ __pycache__/
 
 # Cache folders
 .cache/
+admin-panel/cache/
 client/.cache/
 server/.cache/
 ml-service/.cache/
